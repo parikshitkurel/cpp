@@ -1,0 +1,5 @@
+To Run Any Code
+g++ (filename).cpp -o (filename) # To Compile The Code
+./(filename)   # (Windows: hello.exe)
+g++ hello.cpp -o hello
+./hello   # (Windows: hello.exe)
